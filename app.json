@@ -1,0 +1,48 @@
+{
+  "expo": {
+    "name": "Eglenceli Cerceveler",
+    "slug": "kids-photo-frame",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#FF69B4"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#FF69B4"
+      },
+      "package": "com.altust.kidsphotocerceve",
+      "permissions": [
+        "CAMERA",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Uygulama eglenceli cerceveler eklemek icin fotograflariniza erisim istiyor.",
+          "cameraPermission": "Uygulama eglenceli fotograflar cekmek icin kameraya erisim istiyor."
+        }
+      ],
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "Cerceveli fotograflari kaydetmek icin galeri erisimi gerekiyor.",
+          "savePhotosPermission": "Cerceveli fotograflari kaydetmek icin izin gerekiyor.",
+          "isAccessMediaLocationEnabled": true
+        }
+      ]
+    ]
+  }
+}
